@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "title": "输入框账户余额",
+    "description": "在输入框下方，与输出速度、缓存命中、上下文同排显示已登录的 DeepSeek 账户余额。",
+    "detail": "docs/DETAIL.md"
+  },
+  "balance": {
+    "label": "余额",
+    "bonus": "赠"
+  }
+}

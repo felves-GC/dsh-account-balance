@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "title": "Composer account balance",
+    "description": "Shows the signed-in DeepSeek account balance beside output speed and cache hit under the composer.",
+    "detail": "docs/DETAIL.md"
+  },
+  "balance": {
+    "label": "Balance",
+    "bonus": "Bonus"
+  }
+}

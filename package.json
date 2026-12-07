@@ -1,0 +1,31 @@
+{
+  "name": "dsh-account-balance",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Shows the signed-in DeepSeek account balance in the DSH composer statistics row.",
+  "license": "MIT",
+  "author": "felves-GC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/felves-GC/dsh-account-balance.git"
+  },
+  "keywords": ["dsh-plugin", "deepseek-harness", "account", "balance", "composer"],
+  "engines": {
+    "dsh": ">=0.2.2-rc.3 <0.3.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "docs", "assets", "icon.svg"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}
